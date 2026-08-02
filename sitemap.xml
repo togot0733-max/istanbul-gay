@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <url>
-    <loc>https://hetsc.com</loc>
-    <lastmod>2026-02-15T00:00:00+00:00</lastmod>
-    <priority>1.00</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+   <url>
+      <loc>https://hetsc.com</loc>
+      <lastmod>2026-02-15</lastmod>
+      <priority>1.0</priority>
+   </url>
 </urlset>
