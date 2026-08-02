@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org" xmlns:xsi="http://w3.org" xsi:schemaLocation="http://sitemaps.org http://sitemaps.org/sitemap.xsd">
+<urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https:oton2.hetsc.com</loc>
+    <loc>https://hetsc.com</loc>
     <lastmod>2026-02-15T00:00:00+00:00</lastmod>
     <priority>1.00</priority>
   </url>
